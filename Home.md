@@ -1,6 +1,6 @@
 Welcome to the docker wiki!
 
-
+### Docker Restart policy
 * `no` Do not automatically restart the container. (the default)
 
 * `on-failure` Restart the container if it exits due to an error, which manifests as a non-zero exit code.
@@ -9,3 +9,6 @@ Welcome to the docker wiki!
 
 * `unless-stopped` Similar to always, except that when the container is stopped (manually or otherwise), it is not restarted even after Docker daemon restarts.
 * `$ docker run -d --restart unless-stopped redis`
+* `$ docker update --restart unless-stopped redis`
+And this command will ensure all currently running containers will be restarted unless stopped.
+* `$ docker update --restart unless-stopped $(docker ps -q)`
