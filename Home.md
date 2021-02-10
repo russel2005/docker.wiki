@@ -12,3 +12,9 @@ Welcome to the docker wiki!
 > * `$ docker update --restart unless-stopped redis`
 * And this command will ensure all currently running containers will be restarted unless stopped.
 > * `$ docker update --restart unless-stopped $(docker ps -q)`
+
+## all continer will stop
+`> docker stop $(docker ps -a -q)`
+
+## all container start
+`> docker start $(docker ps -a -q)`
