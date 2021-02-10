@@ -18,3 +18,6 @@ Welcome to the docker wiki!
 
 ### all container start
 `> docker start $(docker ps -a -q)`
+
+### Limited memory use while creating
+`> docker run -d -P --restart always --memory 500M nginx`
